@@ -115,10 +115,10 @@ MultiRelay allows you to:
 * All binaries used by MultiRelay are stored in ./tools/MultiRelay/bin/
      
 * Filenames for these binaries are specified in MultiRelay.py, starting at line 48:
-    MimikatzFilename    = "./MultiRelay/bin/mimikatz.exe"
-    Mimikatzx86Filename = "./MultiRelay/bin/mimikatz_x86.exe"
-    RunAsFileName       = "./MultiRelay/bin/Runas.exe"
-    SysSVCFileName      = "./MultiRelay/bin/Syssvc.exe"
+    * MimikatzFilename    = "./MultiRelay/bin/mimikatz.exe"
+    * Mimikatzx86Filename = "./MultiRelay/bin/mimikatz_x86.exe"
+    * RunAsFileName       = "./MultiRelay/bin/Runas.exe"
+    * SysSVCFileName      = "./MultiRelay/bin/Syssvc.exe"
     
 * Any binaries can be replaced with your own, simply make sure to change the name accordingly in MultiRelay.py.
     The upload local path is ./tools/. If you put your payloads in ./tools/MultiRelay/, you'll have to run: upload MultiRelay/custompayload.exe. Best is to provide the full path.
