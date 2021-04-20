@@ -8,3 +8,4 @@ Responder has several poisoners listening and effectively poisoning any target i
 
 * Multicast DNS (MDNS): First implemented in Apple Bonjour and then most linux distribution, it finally made its way to Windows 10. This protocol is very similar to LLMNR, but it resolves local name with a .local TLD.
 
+<p align="center"><img src="https://i.postimg.cc/X7Jjvb63/LLMNR-NBT-Poisoning-01.png" /></p>
