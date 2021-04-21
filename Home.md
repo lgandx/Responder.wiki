@@ -20,10 +20,10 @@ This tool has several components:
 
 * DHCP spoofer.
 
-* ICMP Redirect MiTM
-
 * Fast SMB scanner (Os version, null session, bootime, RDP open, smb1, signing, domain name)
  
+* Weaponizing Responder.
+
 Each of these components will be documented in this wiki.
 
 
